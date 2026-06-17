@@ -1,0 +1,21 @@
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor/IDE
+.vscode/
+.idea/
+
+# Arquivos temporários
+*.tmp
+*.log
+*.bak
+*.swp
+
+# Dependências, caso futuramente use npm
+node_modules/
+
+# Build, caso futuramente gere arquivos automaticamente
+dist/
+build/
